@@ -1,0 +1,7 @@
+PORT=8000
+MONGODB_URL="mongodb+srv://dalvivivek654:IrtmmKsAegKxkVdM@cluster0.s0awann.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+JWT_SECRET="JHGDSJHKJSD"
+CLOUDINARY_CLOUD_NAME="ayusha23"
+CLOUDINARY_API_KEY="325432498548763"
+CLOUDINARY_API_SECRET ="UscgPDEABp2TFCCAhUGCRy1owCw"
+GROQ_API_KEY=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
